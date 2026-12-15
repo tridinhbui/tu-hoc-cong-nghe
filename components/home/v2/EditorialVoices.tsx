@@ -14,6 +14,12 @@ type Card =
   | { kind: "stat"; key: string; row: LeaderboardRow; metric: Metric }
   | { kind: "quote"; key: string; text: string; name: string; role: string; result?: string };
 
+/** Số nhận xét hiện trên trang chủ. Dải từng chạy cả 23 nhận xét - khoảng
+ *  1.700 chữ, nhiều hơn mọi tờ khác cộng lại - trong khi người đọc chỉ thấy
+ *  ba bốn thẻ một lúc. Sáu thẻ đầu đã đủ khác nhau (sinh viên, kế toán, nhân
+ *  sự, lập trình viên, giáo viên). Lời người học giữ nguyên, không cắt câu. */
+const LANDING_QUOTES = 6;
+
 const ACCENT: Record<Metric, string> = { xp: "border-t-brand-500", streak: "border-t-amber-500", lessons: "border-t-emerald-500" };
 
 function Face({ name, url }: { name: string; url?: string | null }) {
@@ -58,7 +64,7 @@ export default function EditorialVoices() {
     };
   }, []);
 
-  const quotes: Card[] = LEARNER_QUOTES.map((q, i) => ({
+  const quotes: Card[] = LEARNER_QUOTES.slice(0, LANDING_QUOTES).map((q, i) => ({
     kind: "quote",
     key: `q-${i}`,
     text: q.text,

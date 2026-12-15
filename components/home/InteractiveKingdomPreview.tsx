@@ -556,13 +556,9 @@ export default function InteractiveKingdomPreview() {
         )}
 
         {/* Footer Navigation Bar */}
-        <div className="relative z-10 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-stone-800/80 text-xs font-semibold text-stone-400">
-          <div className="flex items-center gap-2">
-            {/* Chấm "đang diễn ra" thôi nhấp nháy: nó luôn bật, nên nhấp nháy
-                vĩnh viễn không báo tin gì mới. */}
-            <span className="w-2 h-2 rounded-full bg-brand-400" />
-            <span>{t.kingdomPreview.ongoing}</span>
-          </div>
+        {/* Dòng "Đang diễn ra: mở khoá vương quốc bằng bài học thật" đã bỏ
+            (đợt cắt chữ 2026-12): nó nhắc lại câu dẫn ngay trên khung. */}
+        <div className="relative z-10 flex flex-wrap items-center justify-end gap-3 pt-4 border-t border-stone-800/80 text-xs font-semibold text-stone-400">
 
           <Link
             href="/login?mode=signup"

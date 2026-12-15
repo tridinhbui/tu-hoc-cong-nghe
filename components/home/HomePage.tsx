@@ -6,19 +6,17 @@ import { getTotalUserCount, getTotalCompletedLessonsCount } from "@/lib/cloudfla
 import { roundedLessonCount } from "@/lib/track-totals";
 import { animateCountTo } from "@/lib/animate-count";
 import { LEARNING_FLOWS } from "@/lib/learning-flows";
-import { EditorialHero, EditorialMarquee, EditorialWorlds } from "@/components/home/v2/EditorialHome";
+import { EditorialHero } from "@/components/home/v2/EditorialHome";
 import EditorialVoices from "@/components/home/v2/EditorialVoices";
 import { EditorialNeeds } from "@/components/home/v2/EditorialNeeds";
 import {
   EditorialNav,
   EditorialFooter,
-  EditorialMethod,
   EditorialCommunity,
   EditorialKingdom,
 } from "@/components/home/v2/EditorialSections";
 import {
   ScrollProgress,
-  EditorialJourney,
   EditorialFaq,
   EditorialFinalCta,
 } from "@/components/home/v2/EditorialMore";
@@ -180,29 +178,23 @@ export default function HomePage() {
           completed={displayedCompletedCount}
           previewHref={FIRST_LESSON_HREF}
         />
-        <EditorialMarquee />
         {/* Bảng xếp hạng live đứng ngay sau hero làm tờ số 1: người mới thấy
             người thật đang học trước khi đọc bất cứ lời hứa nào. */}
         <EditorialCommunity n={1} />
         <EditorialVoices />
         <EditorialNeeds />
-        {/* Thứ tự đọc: người thật đang học (cộng đồng) -> bạn làm được gì
-            (Needs) -> bốn thế giới -> đi thế nào (lộ trình) -> vì sao nhớ lâu
-            (Method) -> phần thưởng (Kingdom) -> giải đáp -> bấm đâu để bắt
-            đầu. Số tờ chạy 1-6 theo đúng thứ tự này.
-            Tờ "Cam kết" (sáu thẻ: miễn phí, 10-15 phút, quiz, chạy code, ôn
-            tập, XP) đã bỏ ở đợt cắt chữ 2026-12: cả sáu ý đã có ở dải marquee
-            ngay dưới hero và ở bốn bước lộ trình. Bong bóng chat "Cơ Cơ" ở
-            Lộ trình / Phương pháp / Hỏi nhanh cũng bỏ vì mỗi câu trả lời chỉ
-            nhắc lại đoạn văn đứng ngay cạnh nó.
-            Tờ "Báo cáo" (số liệu thị trường Malaysia, ManpowerGroup) vẫn ở
-            ngoài trang: nó thuyết phục nhà đầu tư, không giúp ai thử một bài.
-            Tờ THCN_OS trùng ý với Method nên cũng chưa đặt lại. */}
-        <EditorialWorlds n={2} />
-        <EditorialJourney n={3} />
-        <EditorialMethod n={4} />
-        <EditorialKingdom n={5} />
-        <EditorialFaq n={6} />
+        {/* Thứ tự đọc: người thật đang học (cộng đồng + nhận xét) -> bạn làm
+            được gì (Needs) -> phần thưởng (Kingdom) -> giải đáp -> bấm đâu để
+            bắt đầu. Số tờ chạy 1-3 theo đúng thứ tự này.
+            Đợt cắt chữ 2026-12 bỏ các tờ chỉ nhắc lại ý đã có ở chỗ khác:
+            "Cam kết" và dải marquee (miễn phí, 10-15 phút, quiz, ôn tập - đã ở
+            hero và dải đỏ), "Bốn thế giới" (trùng Needs, và chính là thứ làm
+            người mới không biết mình thuộc đâu), "Lộ trình bốn bước" (trùng
+            thẻ "một bài học trông như thế này" ở hero và FAQ), "Phương pháp"
+            (ôn tập ngắt quãng - đã ở hero và FAQ), và bong bóng chat Cơ Cơ.
+            Tờ "Báo cáo" và THCN_OS vẫn ở ngoài trang. */}
+        <EditorialKingdom n={2} />
+        <EditorialFaq n={3} />
         <EditorialFinalCta previewHref={FIRST_LESSON_HREF} />
         <EditorialFooter />
       </div>

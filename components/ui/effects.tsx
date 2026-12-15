@@ -144,7 +144,12 @@ export function Scramble({
   return (
     <span ref={ref} className={className}>
       <span className="sr-only">{text}</span>
-      <span aria-hidden>{out}</span>
+      {/* Chưa vào khung nhìn, hoặc người dùng tắt chuyển động: hiện thẳng
+          `text`. `out` chỉ là trạng thái của hiệu ứng, và nó giữ chữ của lần
+          render đầu - trang chủ kết xuất tĩnh bằng tiếng Việt, nên khi locale
+          đổi sang tiếng Anh ở client mà hiệu ứng không chạy, tiêu đề cứ đứng
+          nguyên tiếng Việt. */}
+      <span aria-hidden>{seen && !reduce ? out : text}</span>
     </span>
   );
 }

@@ -4,13 +4,12 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Plus } from "lucide-react";
 import { useI18n } from "@/lib/i18n/context";
-import { Scramble, useInViewOnce } from "@/components/ui/effects";
+import { Scramble } from "@/components/ui/effects";
 import { Magnetic, Reveal } from "@/components/ui/motion";
 import { INK, Mono, PAPER, RULE, SheetHead } from "@/components/home/v2/kit";
 
 /*
- * Các tờ bổ sung của trang chủ: lộ trình bốn bước, câu hỏi hay gặp, và thẻ
- * mời bắt đầu. Cùng ngôn ngữ biên tập với kit.tsx - đường kẻ,
+ * Các tờ bổ sung của trang chủ: câu hỏi hay gặp và thẻ mời bắt đầu. Cùng ngôn ngữ biên tập với kit.tsx - đường kẻ,
  * không bo góc, không bóng - và cùng luật chuyển động của components/ui/motion:
  * chỉ transform/opacity, giá trị động đi qua CSS variable, đứng yên khi
  * prefers-reduced-motion.
@@ -18,40 +17,6 @@ import { INK, Mono, PAPER, RULE, SheetHead } from "@/components/home/v2/kit";
 
 function prefersReduced() {
   return typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-}
-
-/**
- * Ghi --p (0..1) lên phần tử: đoạn của phần tử đã đi qua giữa màn hình. Một
- * bộ nghe scroll passive + rAF, không setState theo frame.
- */
-function useScrollProgress<T extends HTMLElement>(ref: React.RefObject<T | null>) {
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    if (prefersReduced()) {
-      el.style.setProperty("--p", "1");
-      return;
-    }
-    let raf = 0;
-    const paint = () => {
-      raf = 0;
-      const r = el.getBoundingClientRect();
-      const mid = window.innerHeight * 0.6;
-      const p = Math.min(1, Math.max(0, (mid - r.top) / Math.max(1, r.height)));
-      el.style.setProperty("--p", p.toFixed(3));
-    };
-    const onScroll = () => {
-      if (!raf) raf = requestAnimationFrame(paint);
-    };
-    paint();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll, { passive: true });
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-      if (raf) cancelAnimationFrame(raf);
-    };
-  }, [ref]);
 }
 
 /* ───────────────────────── THANH TIẾN ĐỘ CUỘN ───────────────────────── */
@@ -85,68 +50,6 @@ export function ScrollProgress() {
     <div aria-hidden className="pointer-events-none fixed inset-x-0 top-0 z-50 h-[3px]">
       <div ref={ref} className="h-full origin-left scale-x-0 bg-brand-600 will-change-transform dark:bg-brand-400" />
     </div>
-  );
-}
-
-/* ───────────────────────── LỘ TRÌNH BỐN BƯỚC ───────────────────────── */
-
-function JourneyStep({ i, tag, title, desc, meta }: { i: number; tag: string; title: string; desc: string; meta: string }) {
-  const { ref, seen } = useInViewOnce<HTMLLIElement>("0px 0px -25% 0px");
-  return (
-    <li ref={ref} className="relative grid grid-cols-[2.5rem_minmax(0,1fr)] gap-x-4 pb-10 last:pb-0 sm:grid-cols-[3.5rem_minmax(0,1fr)] sm:gap-x-6">
-      {/* Nút trên trục: đặc xanh khi bước đi vào màn hình, kèm một nhịp ping. */}
-      <div className="relative z-10 flex justify-center">
-        <span
-          className={`mt-1 flex h-9 w-9 items-center justify-center border-2 font-mono text-[12px] font-bold transition-colors duration-500 sm:h-11 sm:w-11 sm:text-[13px] ${
-            seen
-              ? "border-brand-600 bg-brand-600 text-white dark:border-brand-400 dark:bg-brand-400 dark:text-[#0d0e11]"
-              : `${RULE} ${PAPER}`
-          }`}
-        >
-          {String(i + 1).padStart(2, "0")}
-        </span>
-      </div>
-      <Reveal delay={60} y={24} className="min-w-0">
-        <div className={`thcn-lift border-2 ${RULE} ${PAPER} p-5 hover:bg-black/[0.03] dark:hover:bg-white/[0.04] sm:p-6`}>
-          <div className="flex items-center justify-between gap-3">
-            <Mono className="text-accent-strong">{tag}</Mono>
-            <Mono className="opacity-50">{meta}</Mono>
-          </div>
-          <h3 className="mt-3 text-2xl font-black leading-tight tracking-tight sm:text-3xl">{title}</h3>
-          <p className="mt-3 max-w-xl text-[15px] leading-7 opacity-80">{desc}</p>
-        </div>
-      </Reveal>
-    </li>
-  );
-}
-
-export function EditorialJourney({ n }: { n: number }) {
-  const { t } = useI18n();
-  const v = t.home.v2;
-  const spineRef = useRef<HTMLOListElement>(null);
-  useScrollProgress(spineRef);
-
-  return (
-    <section data-dbg="section#journey" className={`border-b-2 ${RULE} ${PAPER} ${INK}`}>
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:gap-8 lg:px-8 lg:py-20">
-        <Reveal className="min-w-0 lg:sticky lg:top-24 lg:col-span-5 lg:self-start">
-          <SheetHead n={n} kicker={v.journeyKicker} title={v.journeyTitle} loading={v.loadJourney} />
-        </Reveal>
-
-        <ol ref={spineRef} className="relative min-w-0 lg:col-span-7">
-          {/* Trục: nền mờ cố định, phần xanh vẽ dài ra theo scroll (--p). */}
-          <span aria-hidden className="absolute bottom-6 left-5 top-6 w-px bg-black/15 dark:bg-white/15 sm:left-7" />
-          <span
-            aria-hidden
-            className="absolute bottom-6 left-5 top-6 w-0.5 -translate-x-px origin-top bg-brand-600 dark:bg-brand-500 sm:left-7"
-            style={{ transform: "scaleY(var(--p, 1))" }}
-          />
-          {v.journeySteps.map((s, i) => (
-            <JourneyStep key={s.tag} i={i} {...s} />
-          ))}
-        </ol>
-      </div>
-    </section>
   );
 }
 

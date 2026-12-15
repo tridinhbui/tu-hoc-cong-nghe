@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useI18n } from "@/lib/i18n/context";
+import { format } from "@/lib/i18n";
 import { LoadBar, Scramble } from "@/components/ui/effects";
 import { CropMarks, Stamp } from "@/components/ui/system";
 import { Reveal } from "@/components/ui/motion";
@@ -33,7 +34,6 @@ export const BAND = "bg-[#0d0e11] text-[#eeebe3] dark:bg-[#15171c]";
 /* i18n-ignore-start: định danh hệ thống, cùng một chuỗi ở mọi ngôn ngữ. */
 export const ID = {
   doc: "TL-THCN/2026",
-  sheet: (n: number) => `TỜ ${String(n).padStart(2, "0")}`,
   coord: (x: number, y: number) => `X${String(x).padStart(4, "0")} Y${String(y).padStart(4, "0")}`,
   os: "THCN_OS v2.6",
   pid: (n: number) => String(1200 + n * 37),
@@ -90,7 +90,7 @@ export function SheetHead({
     <div className={`min-w-0 ${className}`}>
       <div className="relative flex items-center justify-between gap-4 pb-2.5">
         <Mono className={dark ? "text-brand-300" : "text-accent-strong"}>
-          {ID.sheet(n)} — {kicker}
+          {format(t.home.v2.sheetLabel, { n: String(n).padStart(2, "0") })} — {kicker}
         </Mono>
         <Mono className="hidden opacity-50 sm:inline">{ID.doc}</Mono>
         {/* Đường kẻ dưới đầu tờ: vẽ ra từ trái sang phải khi vào khung nhìn. */}
