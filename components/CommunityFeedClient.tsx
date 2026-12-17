@@ -128,7 +128,7 @@ function FeedEmptyArt() {
 
 function FeedSkeleton() {
   // Khối tĩnh, không nhấp nháy: khung chờ là chỗ trống nhạt, không phải một
-  // hiệu ứng (cùng cách ActivityPanel ở trang chủ chờ dữ liệu).
+  // hiệu ứng.
   return (
     <div aria-hidden className="space-y-3">
       {Array.from({ length: 3 }, (_, index) => (
