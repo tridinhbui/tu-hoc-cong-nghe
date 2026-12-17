@@ -1,17 +1,13 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { useReducedMotion } from "framer-motion";
 import { useI18n } from "@/lib/i18n/context";
 import { format } from "@/lib/i18n";
-import { XP_PER_LESSON } from "@/lib/levels";
 import LiveNumber from "@/components/LiveNumber";
-import { TypeText, useInViewOnce } from "@/components/ui/effects";
-import { Magnetic, Parallax, Reveal, useLiveGate, usePointerVars } from "@/components/ui/motion";
+import { Magnetic, Parallax, useLiveGate, usePointerVars } from "@/components/ui/motion";
 import { scrollToNeeds } from "@/components/home/v2/EditorialNeeds";
-import { BAND, Crosshair, ID, INK, Mono, PAPER, RULE, SheetHead, Stamp, useCrosshair } from "@/components/home/v2/kit";
+import { Crosshair, INK, Mono, PAPER, RULE, useCrosshair } from "@/components/home/v2/kit";
 
 /* ───────────────────────── HERO ───────────────────────── */
 
@@ -31,14 +27,10 @@ function LessonPreview() {
         {p.steps.map((s, i) => (
           <li key={s.title} className={`flex gap-4 px-4 py-3 ${i > 0 ? `border-t ${RULE}` : ""}`}>
             <span className="font-mono text-sm font-bold text-accent-strong">{i + 1}</span>
-            <span className="min-w-0">
-              <span className="block text-[15px] font-bold leading-snug">{s.title}</span>
-              <span className="block text-[13px] leading-5 opacity-75">{s.desc}</span>
-            </span>
+            <span className="min-w-0 text-[15px] font-bold leading-snug">{s.title}</span>
           </li>
         ))}
       </ol>
-      <p className={`border-t ${RULE} px-4 py-2.5 text-[12px] font-semibold opacity-70`}>{p.foot}</p>
     </div>
   );
 }
@@ -181,130 +173,6 @@ export function EditorialHero({
             <LessonPreview />
           </div>
         </div>
-      </div>
-    </section>
-  );
-}
-
-/* ───────────────────────── THCN_OS ───────────────────────── */
-
-/**
- * Một "hệ điều hành" giả nhưng không bịa: mọi tiến trình ở đây là việc hệ
- * thống thật làm cho người học, và +XP là XP_PER_LESSON thật.
- */
-export function EditorialOS() {
-  const { t } = useI18n();
-  const v = t.home.v2;
-  const reduce = useReducedMotion();
-  const { ref, seen } = useInViewOnce<HTMLDivElement>();
-  const [tick, setTick] = useState(0);
-
-  useEffect(() => {
-    if (reduce || !seen) return;
-    const id = window.setInterval(() => setTick((n) => n + 1), 1600);
-    return () => window.clearInterval(id);
-  }, [reduce, seen]);
-
-  const logLines = v.osLogLines.map((l) => format(l, { xp: XP_PER_LESSON }));
-  const cycle = logLines.length + 2;
-  const shown = reduce ? logLines.length : Math.min((tick % cycle) + 1, logLines.length);
-  const activeProc = tick % v.osProc.length;
-
-  return (
-    <section data-dbg="section#os" className={`border-b-2 ${RULE} ${BAND}`}>
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:px-8 lg:py-20">
-        <Reveal className="min-w-0 lg:col-span-4">
-          <SheetHead n={3} dark kicker={v.osKicker} title={v.osTitle} loading={v.loadOs} />
-          <p className="mt-5 max-w-sm text-[15px] leading-7 text-[#eeebe3]/70">{v.osSub}</p>
-          <Link
-            href="/login?mode=signup"
-            className="thcn-press group mt-8 inline-flex items-center gap-3 border-2 border-[#eeebe3] px-5 py-3 text-sm font-black uppercase tracking-wide transition-colors hover:bg-[#eeebe3] hover:text-[#0d0e11]"
-          >
-            {v.osCta}
-            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-          </Link>
-          <div className="mt-10">
-            <Stamp className="thcn-stamp inline-block !border-brand-300 !text-brand-300 !outline-brand-300">{v.noteStamp}</Stamp>
-          </div>
-        </Reveal>
-
-        <Reveal delay={150} y={26} className="min-w-0 lg:col-span-8">
-        <div ref={ref} className="min-w-0 border-2 border-[#eeebe3] font-mono text-[12px]">
-          <div className="flex items-center justify-between border-b-2 border-[#eeebe3] bg-[#eeebe3] px-3 py-1.5 text-[#0d0e11]">
-            <span className="font-bold">{ID.os}</span>
-            <span className="flex gap-1">
-              <span className="h-3 w-3 border border-[#0d0e11]" />
-              <span className="h-3 w-3 border border-[#0d0e11]" />
-              <span className="h-3 w-3 bg-[#0d0e11]" />
-            </span>
-          </div>
-
-          <div className="grid sm:grid-cols-2">
-            <div className="border-b border-white/20 sm:border-r">
-              <div className="border-b border-white/20 px-3 py-1.5 uppercase text-brand-300">{v.osProcesses}</div>
-              <ul>
-                {v.osProc.map((p, i) => (
-                  <li
-                    key={p}
-                    className={`grid grid-cols-[3.5rem_1fr_auto] gap-2 px-3 py-1.5 transition-colors ${i === activeProc ? "bg-brand-600 text-white" : ""}`}
-                  >
-                    <span className="opacity-60">{ID.pid(i)}</span>
-                    <span>{p}</span>
-                    <span>{i === activeProc ? ID.run : ID.idle}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="border-b border-white/20">
-              <div className="border-b border-white/20 px-3 py-1.5 uppercase text-brand-300">{v.osQueue}</div>
-              <ul>
-                {v.osQueueItems.map((q, i) => (
-                  <li key={q} className="flex items-center justify-between gap-3 px-3 py-1.5">
-                    <span className="truncate font-sans text-[13px]">{q}</span>
-                    <span className="shrink-0 opacity-60">{v.osDue[i]}</span>
-                  </li>
-                ))}
-              </ul>
-              {/* Đường quên - mỗi lần ôn đẩy nó lên lại. */}
-              <svg viewBox="0 0 200 48" className="mx-3 mb-3 mt-1 h-12 w-[calc(100%-1.5rem)]" aria-hidden>
-                <polyline
-                  className="thcn-draw"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeOpacity="0.5"
-                  strokeWidth="1"
-                  pathLength={1}
-                  points="0,4 30,30 40,6 80,26 92,6 150,20 162,6 200,14"
-                />
-                {[40, 92, 162].map((x) => (
-                  <rect key={x} x={x - 2} y={4} width={4} height={4} className="fill-brand-400" />
-                ))}
-              </svg>
-            </div>
-
-            <div className="sm:col-span-2">
-              <div className="border-b border-white/20 px-3 py-1.5 uppercase text-brand-300">{v.osLog}</div>
-              <ol className="min-h-[9.5rem] px-3 py-2">
-                {logLines.slice(0, shown).map((l, i) => (
-                  <li key={l} className="flex gap-3 py-0.5">
-                    <span className="opacity-40">{String(i + 1).padStart(3, "0")}</span>
-                    <span className="font-sans text-[13px]">
-                      <span className="mr-2 font-mono text-brand-400">›</span>
-                      {i === shown - 1 && !reduce ? <TypeText key={`${Math.floor(tick / cycle)}-${i}`} text={l} speed={22} /> : l}
-                    </span>
-                  </li>
-                ))}
-              </ol>
-            </div>
-          </div>
-
-          <div className="flex justify-between border-t-2 border-[#eeebe3] px-3 py-1.5 opacity-70">
-            <span>{ID.status(12 + (tick % 5) * 7)}</span>
-            <span>{ID.enc}</span>
-          </div>
-        </div>
-        </Reveal>
       </div>
     </section>
   );

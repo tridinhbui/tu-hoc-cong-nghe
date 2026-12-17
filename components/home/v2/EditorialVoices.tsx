@@ -16,9 +16,10 @@ type Card =
 
 /** Số nhận xét hiện trên trang chủ. Dải từng chạy cả 23 nhận xét - khoảng
  *  1.700 chữ, nhiều hơn mọi tờ khác cộng lại - trong khi người đọc chỉ thấy
- *  ba bốn thẻ một lúc. Sáu thẻ đầu đã đủ khác nhau (sinh viên, kế toán, nhân
- *  sự, lập trình viên, giáo viên). Lời người học giữ nguyên, không cắt câu. */
-const LANDING_QUOTES = 6;
+ *  ba bốn thẻ một lúc. Đợt cắt chữ 2026-12 lần ba hạ từ sáu xuống ba (sinh
+ *  viên, kế toán, nhân sự) - riêng dải này từng chiếm 1/3 số chữ của trang.
+ *  Lời người học giữ nguyên, không cắt câu. */
+const LANDING_QUOTES = 3;
 
 const ACCENT: Record<Metric, string> = { xp: "border-t-brand-500", streak: "border-t-amber-500", lessons: "border-t-emerald-500" };
 

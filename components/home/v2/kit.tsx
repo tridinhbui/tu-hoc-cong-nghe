@@ -35,26 +35,6 @@ export const BAND = "bg-[#0d0e11] text-[#eeebe3] dark:bg-[#15171c]";
 export const ID = {
   doc: "TL-THCN/2026",
   coord: (x: number, y: number) => `X${String(x).padStart(4, "0")} Y${String(y).padStart(4, "0")}`,
-  os: "THCN_OS v2.6",
-  pid: (n: number) => String(1200 + n * 37),
-  worldCode: ["W/01", "D/02", "A/03", "S/04"],
-  worldGlyph: ["</>", "Σ", "∴", "$_"],
-  run: "RUN",
-  idle: "IDLE",
-  status: (cpu: number) => `MEM 64K · CPU ${cpu}%`,
-  enc: "UTF-8 · VI",
-  ok: "[ OK ]",
-  ms: (n: number) => `${n}ms`,
-  prompt: "$",
-  path: "THCN://",
-  pct: (n: number) => `${String(n).padStart(3, "0")}%`,
-  sql: "SELECT ten, xp FROM bang_xep_hang WHERE tuan = 'hien_tai';",
-  sqlFile: "query.sql",
-  readme: "README.md",
-  debuggerFile: "tri-nho.ts",
-  featureId: (n: number) => `F${String(n).padStart(2, "0")}`,
-  dir: (s: string) => `/${s}`,
-  build: "BUILD 2026.09",
 };
 /* i18n-ignore-end */
 

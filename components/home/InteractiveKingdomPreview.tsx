@@ -3,18 +3,14 @@
 import { useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { useI18n } from "@/lib/i18n/context";
 import { roundedLessonCount } from "@/lib/track-totals";
 import { format } from "@/lib/i18n";
 import type { Dictionary } from "@/lib/i18n/dictionaries/vi";
 import {
   Crown,
-  Sparkles,
-  Flame,
-  Trophy,
   Zap,
-  Lock,
   ChevronRight,
   RotateCcw,
   CheckCircle2,
@@ -22,8 +18,6 @@ import {
   Gamepad2,
   MapPin,
   Swords,
-  Shield,
-  Coins,
   Landmark,
   Globe,
   Ship,
@@ -35,7 +29,6 @@ type PreviewTab = "map" | "minigame" | "boss";
 interface KingdomBuilding {
   id: string;
   name: string;
-  subtitle: string;
   image: string;
   minLevel: number;
   progress: string;
@@ -44,7 +37,6 @@ interface KingdomBuilding {
   // nhãn phải dịch được, hình thì không. Vẽ bằng Lucide, không bằng emoji.
   icon: LucideIcon;
   badge: string;
-  description: string;
   tags: string[];
 }
 
@@ -52,40 +44,34 @@ const kingdomBuildings = (t: Dictionary): KingdomBuilding[] => [
   {
     id: "data-center",
     name: t.kingdomPreview.dataCenterName,
-    subtitle: t.kingdomPreview.dataCenterSubtitle,
     image: "/rpg/silicon_valley.png",
     minLevel: 5,
     progress: "72%",
     xpReward: 350,
     icon: Landmark,
     badge: t.kingdomPreview.dataCenterBadge,
-    description: t.kingdomPreview.dataCenterDescription,
     tags: [t.kingdomPreview.dataCenterTag1, t.kingdomPreview.dataCenterTag2, t.kingdomPreview.dataCenterTag3],
   },
   {
     id: "backbone",
     name: t.kingdomPreview.backboneName,
-    subtitle: t.kingdomPreview.backboneSubtitle,
     image: "/rpg/empire_state_building.jpg",
     minLevel: 3,
     progress: "48%",
     xpReward: 250,
     icon: Globe,
     badge: t.kingdomPreview.backboneBadge,
-    description: t.kingdomPreview.backboneDescription,
     tags: [t.kingdomPreview.backboneTag1, t.kingdomPreview.backboneTag2, t.kingdomPreview.backboneTag3],
   },
   {
     id: "singapore",
     name: t.kingdomPreview.singaporeName,
-    subtitle: t.kingdomPreview.singaporeSubtitle,
     image: "/rpg/singapore_dock.jpg",
     minLevel: 2,
     progress: "65%",
     xpReward: 180,
     icon: Ship,
     badge: t.kingdomPreview.singaporeBadge,
-    description: t.kingdomPreview.singaporeDescription,
     tags: [
       t.kingdomPreview.singaporeTag1,
       t.kingdomPreview.singaporeTag2,
@@ -95,14 +81,12 @@ const kingdomBuildings = (t: Dictionary): KingdomBuilding[] => [
   {
     id: "pvp",
     name: t.kingdomPreview.pvpName,
-    subtitle: t.kingdomPreview.pvpSubtitle,
     image: "/images/dau-truong-kien-thuc.jpg",
     minLevel: 1,
     progress: "90%",
     xpReward: 400,
     icon: Swords,
     badge: t.kingdomPreview.pvpBadge,
-    description: t.kingdomPreview.pvpDescription,
     tags: [t.kingdomPreview.pvpTag1, t.kingdomPreview.pvpTag2, format(t.kingdomPreview.pvpTag3, { count: roundedLessonCount() })],
   },
 ];
@@ -326,7 +310,6 @@ export default function InteractiveKingdomPreview() {
 
                     <div className="absolute inset-x-0 bottom-0 p-2 pb-2.5">
                       <p className="truncate text-xs font-black text-white drop-shadow-md">{b.name}</p>
-                      <p className="truncate text-[9px] font-semibold text-stone-300">{b.subtitle}</p>
 
                       {/* Mốc mở khoá và phần thưởng lùi về xám. Chúng là thông
                           tin phụ của địa điểm; để chúng ở hổ phách và ngọc thì
@@ -375,14 +358,9 @@ export default function InteractiveKingdomPreview() {
                     <span>{t.kingdomPreview.buildingDetail}</span>
                   </div>
                   <h4 className="text-lg font-black text-white">{selectedBuilding.name}</h4>
-                  <p className="text-xs text-stone-400 mt-0.5 font-semibold">{selectedBuilding.subtitle}</p>
-
-                  {/* Mô tả bỏ viền: một hộp có viền nằm trong một thẻ có viền là
-                      đúng cái lồng khung đang phải dọn. Nền tối hơn một bậc đủ
-                      để tách nó ra khỏi phần chữ quanh nó. */}
-                  <p className="text-xs text-stone-300 leading-relaxed mt-3 bg-stone-950/60 p-3 rounded-md">
-                    {selectedBuilding.description}
-                  </p>
+                  {/* Phụ đề và đoạn mô tả của công trình đã bỏ ở đợt cắt chữ
+                      2026-12: tên công trình và các kỹ năng mở khoá bên dưới
+                      đã nói đủ đây là gì. */}
 
                   <div className="mt-4 space-y-1.5">
                     <p className="text-[10px] font-black uppercase tracking-widest text-stone-400">{t.kingdomPreview.skillsUnlocked}</p>

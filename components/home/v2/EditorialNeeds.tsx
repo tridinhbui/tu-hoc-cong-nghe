@@ -73,7 +73,6 @@ export function EditorialNeeds() {
           <Reveal className="lg:col-span-8">
             <Mono className="text-accent-strong">{f.homeEyebrow}</Mono>
             <h2 className="mt-3 text-[2.1rem] font-black leading-[1.05] tracking-[-0.035em] sm:text-5xl">{f.homeTitle}</h2>
-            <p className="mt-4 max-w-2xl text-[16px] leading-7 opacity-80">{f.homeSub}</p>
           </Reveal>
           <Link
             href="/hoc-theo-nhu-cau"

@@ -75,7 +75,6 @@ export const learningFlowsVi = {
 
     homeEyebrow: "Học theo nhu cầu",
     homeTitle: "Bắt đầu từ việc bạn muốn làm",
-    homeSub: "Không cần biết công nghệ là gì. Chọn một việc, thử tay trước, học lý thuyết sau.",
     homeAll: "Xem tất cả nhu cầu",
 
     goalCard: {
@@ -640,7 +639,6 @@ export const learningFlowsEn: typeof learningFlowsVi = {
 
     homeEyebrow: "Learn by goal",
     homeTitle: "Start from what you want to do",
-    homeSub: "No tech background needed. Pick a goal, try it by hand first, learn the theory after.",
     homeAll: "See all goals",
 
     goalCard: {

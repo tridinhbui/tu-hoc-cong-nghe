@@ -192,7 +192,10 @@ export default function HomePage() {
             người mới không biết mình thuộc đâu), "Lộ trình bốn bước" (trùng
             thẻ "một bài học trông như thế này" ở hero và FAQ), "Phương pháp"
             (ôn tập ngắt quãng - đã ở hero và FAQ), và bong bóng chat Cơ Cơ.
-            Tờ "Báo cáo" và THCN_OS vẫn ở ngoài trang. */}
+            Lần ba (vi 1.102 -> 714 chữ hiển thị): bỏ khung SQL giả và
+            ActivityPanel ở tờ cộng đồng, dải nhận xét còn 3 thẻ, FAQ còn 3
+            câu, bỏ các phụ đề lặp ý; xoá hẳn mã chết EditorialOS /
+            Manifest / Report và các khoá từ điển chỉ chúng dùng. */}
         <EditorialKingdom n={2} />
         <EditorialFaq n={3} />
         <EditorialFinalCta previewHref={FIRST_LESSON_HREF} />
